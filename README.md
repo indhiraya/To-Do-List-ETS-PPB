@@ -5,3 +5,4 @@
 1. Download file APK di atas.
 2. Izinkan instalasi dari sumber tidak dikenal pada perangkat Android Anda.
 3. Install dan jalankan aplikasi.
+4. Gunakan tema terang pada perangkat anda, karena applikasi hanya dapat digunakan dalam tema terang supaya tulisan terlihat.
